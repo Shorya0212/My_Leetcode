@@ -164,6 +164,7 @@
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Shorya0212/My_Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Shorya0212/My_Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shorya0212/My_Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Shorya0212/My_Leetcode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Shorya0212/My_Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sliding Window
 |  |
@@ -288,6 +289,7 @@
 | [3870-count-commas-in-range](https://github.com/Shorya0212/My_Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Shorya0212/My_Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Shorya0212/My_Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Shorya0212/My_Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -636,6 +638,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shorya0212/My_Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1706-where-will-the-ball-fall](https://github.com/Shorya0212/My_Leetcode/tree/master/1706-where-will-the-ball-fall) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shorya0212/My_Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Shorya0212/My_Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
